@@ -1,0 +1,205 @@
+{
+ "atualizado_em": "2026-12-07T22:54",
+ "gasto_fonte": "exemplo",
+ "inicio": "2026-12-02",
+ "entradas_inicio": "2026-12-08",
+ "entradas_com_erro": false,
+ "dias": [
+  {
+   "data": "2026-12-02",
+   "gasto": 35.0,
+   "impressoes": 1830,
+   "cliques": 20,
+   "cliques_botao": 11,
+   "entradas": null,
+   "saidas": null
+  },
+  {
+   "data": "2026-12-03",
+   "gasto": 88.35,
+   "impressoes": 4441,
+   "cliques": 72,
+   "cliques_botao": 21,
+   "entradas": null,
+   "saidas": null
+  },
+  {
+   "data": "2026-12-04",
+   "gasto": 129.46,
+   "impressoes": 7450,
+   "cliques": 83,
+   "cliques_botao": 43,
+   "entradas": null,
+   "saidas": null
+  },
+  {
+   "data": "2026-12-05",
+   "gasto": 138.87,
+   "impressoes": 9771,
+   "cliques": 123,
+   "cliques_botao": 36,
+   "entradas": null,
+   "saidas": null
+  },
+  {
+   "data": "2026-12-06",
+   "gasto": 186.35,
+   "impressoes": 11821,
+   "cliques": 185,
+   "cliques_botao": 45,
+   "entradas": null,
+   "saidas": null
+  },
+  {
+   "data": "2026-12-07",
+   "gasto": 135.0,
+   "impressoes": 9607,
+   "cliques": 167,
+   "cliques_botao": 35,
+   "entradas": null,
+   "saidas": null
+  }
+ ],
+ "campanhas": [
+  {
+   "nome": "MÁSCARA GREEN - CAPTURA GRUPO TELEGRAM",
+   "gasto": 713.03,
+   "impressoes": 44920,
+   "cliques": 650,
+   "cliques_botao": 191
+  }
+ ],
+ "anuncios": [
+  {
+   "nome": "ADS AMBAS MARCAM 03",
+   "gasto": 190.7,
+   "impressoes": 12013,
+   "cliques": 206,
+   "cliques_botao": 47
+  },
+  {
+   "nome": "DICAS AMBAS MARCAM (VÍDEO)",
+   "gasto": 173.09,
+   "impressoes": 10904,
+   "cliques": 129,
+   "cliques_botao": 40
+  },
+  {
+   "nome": "ADS AMBAS MARCAM 01",
+   "gasto": 91.66,
+   "impressoes": 5774,
+   "cliques": 87,
+   "cliques_botao": 28
+  },
+  {
+   "nome": "ADS ESCANTEIO 01",
+   "gasto": 91.08,
+   "impressoes": 5737,
+   "cliques": 84,
+   "cliques_botao": 28
+  },
+  {
+   "nome": "ADS AMBAS MARCAM 02",
+   "gasto": 62.0,
+   "impressoes": 3906,
+   "cliques": 61,
+   "cliques_botao": 16
+  },
+  {
+   "nome": "ADS ESCANTEIO 03",
+   "gasto": 52.57,
+   "impressoes": 3311,
+   "cliques": 49,
+   "cliques_botao": 15
+  },
+  {
+   "nome": "ADS ESCANTEIO 02",
+   "gasto": 51.93,
+   "impressoes": 3271,
+   "cliques": 49,
+   "cliques_botao": 16
+  }
+ ],
+ "custos": [
+  {
+   "data": "2026-12-01",
+   "categoria": "Estrutura de contas",
+   "item": "Contas para anunciar (kit com 3 perfis)",
+   "valor": 346.0,
+   "status": "confirmado",
+   "tipo": "fixo"
+  },
+  {
+   "data": "2026-12-02",
+   "categoria": "Ferramentas",
+   "item": "Programa para usar as contas (mensal)",
+   "valor": 57.86,
+   "status": "confirmado",
+   "tipo": "fixo"
+  },
+  {
+   "data": "2026-12-02",
+   "categoria": "Domínio e hospedagem",
+   "item": "Endereço do site (domínio)",
+   "valor": null,
+   "status": "a confirmar",
+   "tipo": "fixo"
+  },
+  {
+   "data": "2026-12-02",
+   "categoria": "Domínio e hospedagem",
+   "item": "Hospedagem da página",
+   "valor": 0,
+   "status": "confirmado",
+   "tipo": "fixo"
+  },
+  {
+   "data": "2026-12-06",
+   "categoria": "Ferramentas de IA",
+   "item": "Vídeos feitos com IA",
+   "valor": 250.0,
+   "status": "a confirmar",
+   "tipo": "fixo"
+  },
+  {
+   "data": "2026-12-02",
+   "categoria": "Ferramentas de IA",
+   "item": "Fotos do personagem feitas com IA",
+   "valor": null,
+   "status": "a confirmar",
+   "tipo": "fixo"
+  },
+  {
+   "data": "2026-12-06",
+   "categoria": "Ferramentas de IA",
+   "item": "Vídeo e foto do personagem com IA",
+   "valor": null,
+   "status": "a confirmar",
+   "tipo": "fixo"
+  },
+  {
+   "data": null,
+   "categoria": "Estrutura de contas",
+   "item": "Taxas de cartão e recarga",
+   "valor": null,
+   "status": "a confirmar",
+   "tipo": "variavel"
+  },
+  {
+   "data": null,
+   "categoria": "Equipe",
+   "item": "Gestão dos anúncios",
+   "valor": null,
+   "status": "a confirmar",
+   "tipo": "fixo"
+  },
+  {
+   "data": null,
+   "categoria": "Equipe",
+   "item": "Tipster (palpites do canal)",
+   "valor": null,
+   "status": "a confirmar",
+   "tipo": "fixo"
+  }
+ ]
+}

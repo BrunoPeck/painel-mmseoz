@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#07100C">
+<title>Painel de resultados</title>
+<link rel="icon" href="assets/apple-touch-icon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<main class="pagina">
+
+  <header class="topo">
+    <img src="assets/logo-horizontal.svg" alt="Máscara Green" class="logo" width="183" height="29">
+    <p class="atualizado" id="atualizado">Carregando…</p>
+  </header>
+
+  <div class="faixa-exemplo" id="faixa-exemplo" hidden>
+    <strong>Números de exemplo</strong>
+    <span>O gasto com anúncios ainda não está ligado a este painel. Os valores marcados com <em class="tag tag-ex">exemplo</em> são de mentira, só para mostrar como vai ficar.</span>
+  </div>
+
+  <section class="resumo" aria-labelledby="t-resumo">
+    <h1 id="t-resumo" class="vh">Resumo</h1>
+    <div class="periodos" role="tablist" aria-label="Escolha o período">
+      <button role="tab" data-p="ontem">Ontem</button>
+      <button role="tab" data-p="7d" aria-selected="true">7 dias</button>
+      <button role="tab" data-p="mes">Este mês</button>
+    </div>
+    <p class="periodo-txt" id="periodo-txt">&nbsp;</p>
+
+    <div class="numeros">
+      <article class="numero">
+        <p class="frase">Gastamos</p>
+        <p class="grande" id="n-gasto">—</p>
+        <p class="apoio">em anúncios <span id="tag-gasto"></span></p>
+      </article>
+      <article class="numero">
+        <p class="frase">Entraram</p>
+        <p class="grande" id="n-entradas">—</p>
+        <p class="apoio">pessoas no canal do Telegram <span id="tag-entradas"></span></p>
+      </article>
+      <article class="numero destaque">
+        <p class="frase">Cada pessoa custou</p>
+        <p class="grande" id="n-custo">—</p>
+        <p class="apoio" id="conta-custo">&nbsp;</p>
+      </article>
+    </div>
+    <p class="nota-real" id="nota-real" hidden></p>
+  </section>
+
+  <section class="bloco" aria-labelledby="t-dia">
+    <h2 id="t-dia">Dia a dia</h2>
+    <p class="sub" id="sub-dia">&nbsp;</p>
+    <div class="graficos-lado">
+    <div class="grafico">
+      <h3><i class="bola b-gasto"></i>Quanto gastamos por dia</h3>
+      <div id="g-gasto"></div>
+    </div>
+    <div class="grafico">
+      <h3><i class="bola b-entr"></i>Quantas pessoas entraram por dia</h3>
+      <div id="g-entradas"></div>
+    </div>
+    </div>
+  </section>
+
+  <section class="bloco" aria-labelledby="t-dinheiro">
+    <h2 id="t-dinheiro">Para onde foi o dinheiro</h2>
+    <p class="sub" id="sub-dinheiro">&nbsp;</p>
+    <div class="abas" role="tablist" aria-label="Tipo de custo">
+      <button role="tab" data-a="geral" aria-selected="true">Visão geral</button>
+      <button role="tab" data-a="fixo">Fixos</button>
+      <button role="tab" data-a="variavel">Variáveis</button>
+    </div>
+    <p class="aba-expl" id="aba-expl">&nbsp;</p>
+    <div class="resumo-tipos" id="resumo-tipos"></div>
+    <ul class="destinos" id="destinos"></ul>
+    <div class="total-linha"><span id="total-rot">Total</span><strong id="total-geral">—</strong></div>
+    <p class="nota" id="nota-total" hidden></p>
+    <div class="confirmar" id="confirmar" hidden>
+      <p class="confirmar-tit">A confirmar <span>(não entra no total)</span></p>
+      <ul id="lista-confirmar"></ul>
+    </div>
+  </section>
+
+  <details class="bloco detalhes">
+    <summary>Ver detalhes <span>números técnicos dos anúncios</span></summary>
+    <div class="det-corpo">
+      <p class="nota" id="det-aviso"></p>
+      <h3>Por dia</h3>
+      <div class="rolagem"><table id="tab-dias"></table></div>
+      <h3>Por campanha</h3>
+      <div class="rolagem"><table id="tab-camp"></table></div>
+      <h3>Por anúncio</h3>
+      <div class="rolagem"><table id="tab-ads"></table></div>
+      <dl class="glossario">
+        <dt>Impressões</dt><dd>quantas vezes o anúncio apareceu na tela de alguém.</dd>
+        <dt>CTR</dt><dd>de cada 100 vezes que apareceu, quantas viraram clique.</dd>
+        <dt>CPM</dt><dd>quanto custou aparecer 1.000 vezes.</dd>
+        <dt>CPC</dt><dd>quanto custou cada clique.</dd>
+        <dt>Cliques no botão</dt><dd>cliques no botão do Telegram na página (contados pelo Meta). Nem todo clique vira entrada no canal.</dd>
+        <dt>Saídas</dt><dd>pessoas que saíram do canal no dia.</dd>
+      </dl>
+    </div>
+  </details>
+
+  <footer class="rodape">Painel privado. Não compartilhe este link.</footer>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
