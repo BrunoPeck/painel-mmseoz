@@ -1,6 +1,6 @@
 {
  "versao": 2,
- "atualizado_em": "2026-12-09T08:05",
+ "atualizado_em": "2026-12-10T00:10",
  "gasto_fonte": "exemplo",
  "inicio": "2026-12-02",
  "entradas_inicio": "2026-12-08",
@@ -75,8 +75,17 @@
    "impressoes": 0,
    "cliques": 0,
    "cliques_botao": 0,
-   "entradas": 56,
-   "saidas": 37
+   "entradas": 102,
+   "saidas": 85
+  },
+  {
+   "data": "2026-12-10",
+   "gasto": null,
+   "impressoes": 0,
+   "cliques": 0,
+   "cliques_botao": 0,
+   "entradas": 0,
+   "saidas": 0
   }
  ],
  "campanhas": [
