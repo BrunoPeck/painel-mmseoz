@@ -1,6 +1,6 @@
 {
  "versao": 2,
- "atualizado_em": "2026-12-26T13:07",
+ "atualizado_em": "2026-12-28T09:45",
  "gasto_fonte": "exemplo",
  "inicio": "2026-12-02",
  "entradas_inicio": "2026-12-08",
@@ -228,8 +228,26 @@
    "impressoes": 0,
    "cliques": 0,
    "cliques_botao": 0,
-   "entradas": 5,
+   "entradas": 6,
+   "saidas": 28
+  },
+  {
+   "data": "2026-12-27",
+   "gasto": null,
+   "impressoes": 0,
+   "cliques": 0,
+   "cliques_botao": 0,
+   "entradas": 12,
    "saidas": 15
+  },
+  {
+   "data": "2026-12-28",
+   "gasto": null,
+   "impressoes": 0,
+   "cliques": 0,
+   "cliques_botao": 0,
+   "entradas": 0,
+   "saidas": 1
   }
  ],
  "campanhas": [
